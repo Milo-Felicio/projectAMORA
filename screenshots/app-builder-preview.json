@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Projeto Amora",
+      "hasCanvas": false,
+      "bodyTextLen": 353,
+      "bodyTextHash": "1b30380bd35ed3a792d140e98999ba687822670bde6946916be2207a4af4be18",
+      "bodyTextPrefix": "projeto amora terça-feira, 13 de outubro como você está se senti",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Projeto Amora",
+      "hasCanvas": false,
+      "bodyTextLen": 353,
+      "bodyTextHash": "1b30380bd35ed3a792d140e98999ba687822670bde6946916be2207a4af4be18",
+      "bodyTextPrefix": "projeto amora terça-feira, 13 de outubro como você está se senti",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
