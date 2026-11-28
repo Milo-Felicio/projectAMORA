@@ -86,7 +86,7 @@ function Home() {
             })}
           </div>
           <p className={`mt-4 min-h-6 text-center text-sm font-extrabold ${current ? "text-berry" : "text-muted"}`} aria-live="polite">
-            {current ? `anotado para hoje: ${current.label}` : "escolha um rosto, do mais feliz ao mais difícil"}
+            {current ? `anotado para hoje: ${current.label}` : "escolha um rosto, do mais feliz ao mais triste"}
           </p>
         </div>
       </section>
